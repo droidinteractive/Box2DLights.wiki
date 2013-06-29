@@ -15,3 +15,6 @@ Abstract class that contains shared parameters between PointLight and ConeLight 
 
 # Directional Light
 Class to simulate a light source with an infinite distance. The direction and intensity is the same everywhere. Great for simulating sunlight. 
+
+# Shader
+Class to load and compile external shader files.
