@@ -1,0 +1,30 @@
+### Minimum Code Setup
+Within your libGDX project, add the following:
+
+**Globals**<br>
+```java
+public RayHandler rayHandler;
+```
+
+**create() or show()**<br>
+```java
+this.rayHandler = new RayHandler(this.world);
+RayHandler.setGammaCorrection(true);     // enable or disable gamma correction
+RayHandler.useDiffuseLight(false);       // enable or disable diffused lighting
+this.rayHandler.setBlur(true);           // enabled or disable blur
+this.rayHandler.setBlurNum(1);           // set number of gaussian blur passes
+this.rayHandler.setShadows(true);        // enable or disable shadow
+this.rayHandler.setCulling(true);        // enable or disable culling
+this.rayHandler.setAmbientLight(0.9f);   // set default ambient light
+
+// Two different ways to create a PointLight
+new PointLight(rayHandler, 500, Color.RED, 50, -5, 35);
+new PointLight(rayHandler, 500, new Color(1f, 0f, 0f, 1f), 50, -5, 35);
+```
+
+**render()**<br>
+Be sure to call this after the objects you wish to render shadows for and NOT inside begin/end statements.
+```java
+this.rayHandler.setCombinedMatrix(this.camera.combined);		
+this.rayHandler.updateAndRender();		
+```
