@@ -18,8 +18,8 @@ this.rayHandler.setCulling(true);        // enable or disable culling
 this.rayHandler.setAmbientLight(0.9f);   // set default ambient light
 
 // Two different ways to create a PointLight
-new PointLight(rayHandler, 500, Color.RED, 50, -5, 35);
-new PointLight(rayHandler, 500, new Color(1f, 0f, 0f, 1f), 50, -5, 35);
+new PointLight(rayHandler, 500, Color.RED, 50, -5, 10);
+new PointLight(rayHandler, 500, new Color(1f, 0.5f, 1f, 1f), 150, 0, 30);
 ```
 
 **render()**<br>
