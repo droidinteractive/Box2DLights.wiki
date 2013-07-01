@@ -1,5 +1,7 @@
 ### Minimum Code Setup
-Within your libGDX project, add the following:
+Copy the box2dlights.jar to your libGDX projects 'libs/' folder. Add box2dlights.jar to the projects Build Path.
+
+Within your libGDX project source, add the following:
 
 **Globals**<br>
 ```java
