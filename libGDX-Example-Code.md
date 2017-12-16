@@ -30,3 +30,5 @@ Be sure to call this after the objects you wish to render shadows for and NOT in
 this.rayHandler.setCombinedMatrix(this.camera.combined);		
 this.rayHandler.updateAndRender();		
 ```
+
+An example of using Box2dLight on [LibGDX.info](https://libgdx.info/box2d-light-pooled-particle-effects-and-particleemitter2d)
